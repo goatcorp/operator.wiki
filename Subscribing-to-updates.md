@@ -1,3 +1,4 @@
+# Guide
 To subscribe to updates, send an email to <TBA> with the subject: `[op] subscribe`. In the message body, include the following:
 Field|Description
 ---|---
