@@ -9,3 +9,7 @@ Field|Description
 github: yourgithub
 interval: 6h30m
 ```
+
+If your email was well-formed, you will receive a confirmation email from Caprine Operator. Be sure to add <TBA> to your Safe Senders list, or its updates will probably be flagged as spam.
+
+If you don't get a confirmation email, you probably did something dumb like ask for a negative reporting interval.
