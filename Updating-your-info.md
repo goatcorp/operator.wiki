@@ -1,5 +1,5 @@
 # Guide
-If you want to update your user information, send an email to the Operator with the subject line `[op] update`. The body of the email follows the same conventions as subscribing. If you specify a field but leave it empty, that will be interpreted as deleting the value (unless you try to delete the reporting interval).
+If you want to update your reader information, send an email to the Operator with the subject line `[op] update`. The body of the email follows the same conventions as subscribing. If you specify a field but leave it empty, that will be interpreted as deleting the value (unless you try to delete the reporting interval).
 
 # Example
 ```
