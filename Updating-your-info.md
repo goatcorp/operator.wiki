@@ -9,4 +9,10 @@ interval: 3h
 
 This deletes any stored GitHub username, and adjusts your report interval to 3 hours.
 
+```
+interval: 30m
+```
+
+This adjusts your report interval to 30 minutes, without affecting your stored GitHub username.
+
 After sending the update request, you will receive a confirmation email.
